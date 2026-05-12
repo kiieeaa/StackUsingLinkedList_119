@@ -67,3 +67,7 @@ public:
     }
     // isempty operation: check of the stack is empty
     bool isEmpty()
+    {
+        return top == NULL; // return true if stack is empty
+    }
+};
