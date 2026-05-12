@@ -42,6 +42,26 @@ public:
         }
         Node* temp = top;
         top = top->next;   
-        cout << "pop value: " << temp->data << endl;
+        cout << "popped value: " << top->data << endl;
+        
+    }
+    // pell top operation : retrive the value of the topmost element without removing 
+    void peek()
+    {
+        if (top==NULL)
+        {
+            cout << "List is Empty" << endl;
+        }
+        else
+        {
+            Node*current = top;
+            while (current != NULL)
+            {
+                cout << current->data << " "<< endl;
+                current = current->next;
+                
+            }
+            cout << endl;
+        }
     }
 };
