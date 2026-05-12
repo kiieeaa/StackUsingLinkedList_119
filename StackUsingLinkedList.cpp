@@ -31,6 +31,17 @@ public:
         newNode->data = value;
         newNode->next = top;
         top = newNode;
+        cout << "push value: " << value << endl;
         return value;
+    }
+    //pop operation: remove the topmost element from the stack
+    void pop()
+    {
+        if (isEmpty()) {
+            cout << "stack is empty." << endl;
+        }
+        Node* temp = top;
+        top = top->next;   
+        cout << "pop value: " << temp->data << endl;
     }
 };
