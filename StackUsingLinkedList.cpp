@@ -71,3 +71,12 @@ public:
         return top == NULL; // return true if stack is empty
     }
 };
+
+int main()
+{
+    Stack stack;
+    int choice = 0;
+
+        
+
+}
