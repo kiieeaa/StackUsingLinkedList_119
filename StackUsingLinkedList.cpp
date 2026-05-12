@@ -65,4 +65,5 @@ public:
         }
         //return the value of the node
     }
-};
+    // isempty operation: check of the stack is empty
+    bool isEmpty()
