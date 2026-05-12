@@ -14,3 +14,9 @@ public:
     
 };
 
+//stack class
+class Stack 
+{
+private:
+    Node *top;  // pointer to the top of the stack
+
