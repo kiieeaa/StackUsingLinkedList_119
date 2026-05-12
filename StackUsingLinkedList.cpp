@@ -81,6 +81,7 @@ int main()
     {
         cout << "1. Push\n";
         cout << "2. Pop\n";
+        cout << "3. Peek\n";
 
         cout << "Enter your choice: ";
         cin >> choice;
